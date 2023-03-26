@@ -9,16 +9,16 @@ Readform can listen to your myFT RSS feed and send everything you are interested
 
 # How to send articles of interest to Readwise Reader?
 1. First, you need an account of Financial Time with an active subscription.
-2. You can follow the topics you are interested in at https://www.ft.com/myft/following
-3. In the [Contact Preferences](https://www.ft.com/myft/alerts/) settings page, choose to enable the RSS feed and copy your RSS address.
+2. Follow the topics you are interested in at https://www.ft.com/myft/following. This will decide the topics of articles that will appear in your Reader feed.
+3. In the [Contact Preferences](https://www.ft.com/myft/alerts/) settings page, choose to enable the RSS feed and copy your RSS feed link.
     <img width="651" src="https://user-images.githubusercontent.com/16500161/227784176-2e1b4ce8-5f01-4bd0-bca5-0507979e5427.png">
-4. Find one machine that will run 24 hours a day. Your computer or cloud virtual machine should all be fine. [Install Docker](https://docs.docker.com/engine/install/) on that machine if you haven't done that.
+4. Find one machine that will run 24 hours a day. Your computer or a cloud virtual machine should all be fine. [Install Docker](https://docs.docker.com/engine/install/) on that machine if you haven't done that.
 5. Run the single command below. Replace the path part in the bracket with an actual valid path for Readform data.
     ```
     docker run --restart=always -d -p 5000:5000\
-    -v [your-local-empty-path]:/var/app/data fr0der1c/readform:latest
+    -v [absolute-path-to-a-local-empty-dir]:/var/app/data fr0der1c/readform:latest
     ```
-6. Visit http://127.0.0.1:5000 to access Readform web UI. 
+6. Open http://127.0.0.1:5000 to access Readform web UI. 
 
     <img width="651" src="https://user-images.githubusercontent.com/16500161/227784610-7a1f9d86-e455-4876-bd5d-f16896d56e30.png">
 7. Check Financial Times in the "Enabled Websites" option.
@@ -27,4 +27,4 @@ Readform can listen to your myFT RSS feed and send everything you are interested
 10. In the "Website: Financial Times" section, fill in your username and your RSS feed link you got in step 3. 
 11. Click the "Save" button.
 11. The FT.com agent should start running. You should receive an email from FT.com with a one-time login verification code in a moment. Fill in the code to the "Email verification Code" input box, and click the "Save" button again.
-12. Wait for a few minutes. Articles from FT.com should pop up in the feed section of your Readwise Reader!
+12. Wait for a few minutes. Articles from FT.com should pop up in your Reader feed!
